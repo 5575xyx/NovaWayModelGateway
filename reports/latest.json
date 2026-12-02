@@ -1,9 +1,9 @@
 {
   "schemaVersion": 2,
-  "date": "2026-12-01",
-  "generatedAt": "2026-12-01T10:57:44.425Z",
-  "reportPath": "reports/provider-free-model-audit-2026-12-01.md",
-  "totalModels": 72,
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-02T17:32:41.188Z",
+  "reportPath": "reports/provider-free-model-audit-2026-12-03.md",
+  "totalModels": 71,
   "providers": [
     {
       "id": "openrouter",
@@ -60,14 +60,14 @@
           "contextWindow": 200000
         },
         {
-          "id": "particle-ai/particle-1:free",
-          "displayName": "Particle AI: Particle-1 (free)",
-          "contextWindow": 1048576
-        },
-        {
           "id": "recursive/flint-v1.0:free",
           "displayName": "Recursive: Flint (free)",
           "contextWindow": 262144
+        },
+        {
+          "id": "scaledown/toolcall:free",
+          "displayName": "ScaleDown: Toolcall (free)",
+          "contextWindow": 1000000
         }
       ]
     },
@@ -325,7 +325,7 @@
       "id": "kilo",
       "display": "Kilo Code",
       "status": "ok",
-      "count": 10,
+      "count": 9,
       "freeType": "聚合免费模型",
       "freeBasis": "白名单 + 零价格双重验证，覆盖 17+ 个免费模型",
       "risk": "免费层约 200 请求/小时；部分模型与 OpenRouter 重叠",
@@ -364,11 +364,6 @@
           "id": "openrouter/auto",
           "displayName": "OpenRouter Auto Router",
           "contextWindow": 2000000
-        },
-        {
-          "id": "openrouter/bodybuilder",
-          "displayName": "OpenRouter Body Builder (beta)",
-          "contextWindow": 128000
         },
         {
           "id": "openrouter/free",
@@ -469,8 +464,8 @@
       "risk": "匿名通道与免费层有速率和并发限制；部分免费模型只在 Go tier 提供；上游目录与定价可能随时变化",
       "models": [
         {
-          "id": "opencode:beam-free",
-          "displayName": "beam-free",
+          "id": "opencode:beam-contributor",
+          "displayName": "beam-contributor",
           "contextWindow": 1048576
         },
         {
@@ -527,14 +522,39 @@
     }
   ],
   "changes": {
-    "comparedWith": "2026-11-30",
-    "added": [],
-    "removed": [
+    "comparedWith": "2026-12-01",
+    "added": [
+      {
+        "provider": "openrouter",
+        "id": "scaledown/toolcall:free",
+        "displayName": "ScaleDown: Toolcall (free)",
+        "contextWindow": 1000000
+      },
       {
         "provider": "opencode",
-        "id": "opencode:hungerg-free",
-        "displayName": "hungerg-free",
-        "contextWindow": 1000000
+        "id": "opencode:beam-contributor",
+        "displayName": "beam-contributor",
+        "contextWindow": 1048576
+      }
+    ],
+    "removed": [
+      {
+        "provider": "openrouter",
+        "id": "particle-ai/particle-1:free",
+        "displayName": "Particle AI: Particle-1 (free)",
+        "contextWindow": 1048576
+      },
+      {
+        "provider": "kilo",
+        "id": "openrouter/bodybuilder",
+        "displayName": "OpenRouter Body Builder (beta)",
+        "contextWindow": 128000
+      },
+      {
+        "provider": "opencode",
+        "id": "opencode:beam-free",
+        "displayName": "beam-free",
+        "contextWindow": 1048576
       }
     ],
     "comparedProviders": [
