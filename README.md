@@ -33,13 +33,13 @@
 
 <!-- AUDIT-SUMMARY-START -->
 
-> **目录审计于 2026-12-03（Asia/Shanghai）更新：71 个免费模型入口，覆盖 11/15 个 Provider。** 这里统计的是通过免费规则过滤的 Provider 模型入口，同一模型出现在多个 Provider 时会分别计数；本次未发送真实推理请求。
+> **目录审计于 2026-12-04（Asia/Shanghai）更新：73 个免费模型入口，覆盖 11/15 个 Provider。** 这里统计的是通过免费规则过滤的 Provider 模型入口，同一模型出现在多个 Provider 时会分别计数；本次未发送真实推理请求。
 
 > 未配置密钥：Google Gemini、GitHub Models。 本次目录失败：Cohere、Hugging Face。
 
 | Provider                 | 状态      | 免费模型数 | 免费类型                 |
 | ------------------------ | --------- | ---------: | ------------------------ |
-| OpenRouter               | 🟢 正常   |         11 | 零价格模型               |
+| OpenRouter               | 🟢 正常   |         13 | 零价格模型               |
 | Google Gemini            | ⚪ 未接入 |     未接入 | 账号 Free Tier           |
 | Zhipu AI                 | 🟢 正常   |          2 | 官方免费型号             |
 | SiliconFlow              | 🟢 正常   |          5 | 免费白名单               |
@@ -55,34 +55,34 @@
 | Agnes AI (International) | 🟢 正常   |          6 | 官方免费模型             |
 | OpenCode Zen             | 🟢 正常   |         11 | 实时零价模型（匿名通道） |
 
-[查看稳定的完整免费模型清单](FREE_MODELS.md) · [查看本次目录审计报告](reports/provider-free-model-audit-2026-12-03.md)
+[查看稳定的完整免费模型清单](FREE_MODELS.md) · [查看本次目录审计报告](reports/provider-free-model-audit-2026-12-04.md)
 
 ### 今日变化
 
-与 2026-12-01 相比，在成功比较的 11 个 Provider 中：**新增 2 个，移除 3 个**。
+与 2026-12-03 相比，在成功比较的 11 个 Provider 中：**新增 3 个，移除 1 个**。
 
 <details>
-<summary>查看新增的 2 个模型</summary>
+<summary>查看新增的 3 个模型</summary>
 
-- `openrouter:scaledown/toolcall:free`
-- `opencode:opencode:beam-contributor`
+- `openrouter:~recursive/flint-latest:free`
+- `openrouter:particle-ai/particle-1:free`
+- `openrouter:recursive/flint-v1.1:free`
 
 </details>
 
 <details>
-<summary>查看移除的 3 个模型</summary>
+<summary>查看移除的 1 个模型</summary>
 
-- `openrouter:particle-ai/particle-1:free`
-- `kilo:openrouter/bodybuilder`
-- `opencode:opencode:beam-free`
+- `openrouter:recursive/flint-v1.0:free`
 
 </details>
 
 ### 展开完整模型列表
 
 <details>
-<summary><strong>OpenRouter · 11 个模型</strong></summary>
+<summary><strong>OpenRouter · 13 个模型</strong></summary>
 
+- `openrouter:~recursive/flint-latest:free` — Recursive: Flint Latest (free)
 - `openrouter:baidu/ernie-5.5-flash-preview:free` — Baidu: ERNIE-5.5-Flash-Preview (free)
 - `openrouter:google/gemma-4-26b-a4b-it:free` — Google: Gemma 4 26B A4B (free)
 - `openrouter:google/gemma-4-31b-it:free` — Google: Gemma 4 31B (free)
@@ -92,7 +92,8 @@
 - `openrouter:nvidia/nemotron-3.5-lightning:free` — NVIDIA: Nemotron 3.5 Lightning (free)
 - `openrouter:nvidia/nemotron-3.5-super-vl:free` — NVIDIA: Nemotron 3.5 Super VL (free)
 - `openrouter:openrouter/free` — Free Models Router
-- `openrouter:recursive/flint-v1.0:free` — Recursive: Flint (free)
+- `openrouter:particle-ai/particle-1:free` — Particle AI: Particle-1 (free)
+- `openrouter:recursive/flint-v1.1:free` — Recursive: Flint 1.1 (free)
 - `openrouter:scaledown/toolcall:free` — ScaleDown: Toolcall (free)
 
 </details>
