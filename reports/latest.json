@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "date": "2026-12-05",
-  "generatedAt": "2026-12-05T03:40:42.204Z",
-  "reportPath": "reports/provider-free-model-audit-2026-12-05.md",
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T03:18:28.672Z",
+  "reportPath": "reports/provider-free-model-audit-2026-12-06.md",
   "totalModels": 75,
   "providers": [
     {
@@ -542,21 +542,8 @@
     }
   ],
   "changes": {
-    "comparedWith": "2026-12-04",
-    "added": [
-      {
-        "provider": "opencode",
-        "id": "opencode:subq-savant-1.4-free",
-        "displayName": "subq-savant-1.4-free",
-        "contextWindow": 4194304
-      },
-      {
-        "provider": "opencode",
-        "id": "opencode:tinsel-alpha-free",
-        "displayName": "tinsel-alpha-free",
-        "contextWindow": 1048576
-      }
-    ],
+    "comparedWith": "2026-12-05",
+    "added": [],
     "removed": [],
     "comparedProviders": [
       "openrouter",
