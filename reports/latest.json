@@ -1,15 +1,15 @@
 {
   "schemaVersion": 2,
-  "date": "2026-12-09",
-  "generatedAt": "2026-12-09T06:48:31.731Z",
-  "reportPath": "reports/provider-free-model-audit-2026-12-09.md",
-  "totalModels": 75,
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T10:29:13.589Z",
+  "reportPath": "reports/provider-free-model-audit-2026-12-10.md",
+  "totalModels": 74,
   "providers": [
     {
       "id": "openrouter",
       "display": "OpenRouter",
       "status": "ok",
-      "count": 13,
+      "count": 12,
       "freeType": "零价格模型",
       "freeBasis": "实时目录中仅保留 `:free` 或 `openrouter/free`、输入输出价格均为 0、仅输出文本的模型",
       "risk": "免费账号通常共享日请求额度；上游目录和限额会变",
@@ -63,11 +63,6 @@
           "id": "openrouter/free",
           "displayName": "Free Models Router",
           "contextWindow": 200000
-        },
-        {
-          "id": "particle-ai/particle-1:free",
-          "displayName": "Particle AI: Particle-1 (free)",
-          "contextWindow": 1048576
         },
         {
           "id": "recursive/flint-v1.1:free",
@@ -489,8 +484,8 @@
           "contextWindow": 200000
         },
         {
-          "id": "opencode:flint-40b-free",
-          "displayName": "flint-40b-free",
+          "id": "opencode:flint-v1.1-free",
+          "displayName": "flint-v1.1-free",
           "contextWindow": 262144
         },
         {
@@ -542,27 +537,27 @@
     }
   ],
   "changes": {
-    "comparedWith": "2026-12-08",
+    "comparedWith": "2026-12-09",
     "added": [
       {
-        "provider": "openrouter",
-        "id": "meta/muse-ember-1.1:free",
-        "displayName": "Meta: Muse Ember 1.1 (free)",
-        "contextWindow": 1048576
-      },
-      {
         "provider": "opencode",
-        "id": "opencode:muse-ember-1.1-free",
-        "displayName": "muse-ember-1.1-free",
-        "contextWindow": 1048576
+        "id": "opencode:flint-v1.1-free",
+        "displayName": "flint-v1.1-free",
+        "contextWindow": 262144
       }
     ],
     "removed": [
       {
-        "provider": "opencode",
-        "id": "opencode:tinsel-alpha-free",
-        "displayName": "tinsel-alpha-free",
+        "provider": "openrouter",
+        "id": "particle-ai/particle-1:free",
+        "displayName": "Particle AI: Particle-1 (free)",
         "contextWindow": 1048576
+      },
+      {
+        "provider": "opencode",
+        "id": "opencode:flint-40b-free",
+        "displayName": "flint-40b-free",
+        "contextWindow": 262144
       }
     ],
     "comparedProviders": [
