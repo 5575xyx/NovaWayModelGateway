@@ -1,9 +1,9 @@
 {
   "schemaVersion": 2,
-  "date": "2026-12-11",
-  "generatedAt": "2026-12-11T11:36:26.126Z",
-  "reportPath": "reports/provider-free-model-audit-2026-12-11.md",
-  "totalModels": 74,
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T11:52:36.788Z",
+  "reportPath": "reports/provider-free-model-audit-2026-12-12.md",
+  "totalModels": 73,
   "providers": [
     {
       "id": "openrouter",
@@ -463,7 +463,7 @@
       "id": "opencode",
       "display": "OpenCode Zen",
       "status": "ok",
-      "count": 13,
+      "count": 12,
       "freeType": "实时零价模型（匿名通道）",
       "freeBasis": "实时抓取 https://opencode.ai/zen（Zen / Zen Go 双 tier）目录，并以 models.dev 定价 cost=0 判定免费；未配置密钥时回退匿名通道（Bearer public）",
       "risk": "匿名通道与免费层有速率和并发限制；部分免费模型只在 Go tier 提供；上游目录与定价可能随时变化",
@@ -524,11 +524,6 @@
           "contextWindow": 1048576
         },
         {
-          "id": "opencode:seaglass-alpha-free",
-          "displayName": "seaglass-alpha-free",
-          "contextWindow": 1048576
-        },
-        {
           "id": "opencode:subq-savant-1.4-free",
           "displayName": "subq-savant-1.4-free",
           "contextWindow": 4194304
@@ -537,9 +532,16 @@
     }
   ],
   "changes": {
-    "comparedWith": "2026-12-10",
+    "comparedWith": "2026-12-11",
     "added": [],
-    "removed": [],
+    "removed": [
+      {
+        "provider": "opencode",
+        "id": "opencode:seaglass-alpha-free",
+        "displayName": "seaglass-alpha-free",
+        "contextWindow": 1048576
+      }
+    ],
     "comparedProviders": [
       "openrouter",
       "zhipu",

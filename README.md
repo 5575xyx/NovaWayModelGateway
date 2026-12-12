@@ -33,7 +33,7 @@
 
 <!-- AUDIT-SUMMARY-START -->
 
-> **目录审计于 2026-12-11（Asia/Shanghai）更新：74 个免费模型入口，覆盖 11/15 个 Provider。** 这里统计的是通过免费规则过滤的 Provider 模型入口，同一模型出现在多个 Provider 时会分别计数；本次未发送真实推理请求。
+> **目录审计于 2026-12-12（Asia/Shanghai）更新：73 个免费模型入口，覆盖 11/15 个 Provider。** 这里统计的是通过免费规则过滤的 Provider 模型入口，同一模型出现在多个 Provider 时会分别计数；本次未发送真实推理请求。
 
 > 未配置密钥：Google Gemini、GitHub Models。 本次目录失败：Cohere、Hugging Face。
 
@@ -53,13 +53,20 @@
 | Kilo Code                | 🟢 正常   |          9 | 聚合免费模型             |
 | Agnes AI (China)         | 🟢 正常   |          5 | 官方免费模型             |
 | Agnes AI (International) | 🟢 正常   |          6 | 官方免费模型             |
-| OpenCode Zen             | 🟢 正常   |         13 | 实时零价模型（匿名通道） |
+| OpenCode Zen             | 🟢 正常   |         12 | 实时零价模型（匿名通道） |
 
-[查看稳定的完整免费模型清单](FREE_MODELS.md) · [查看本次目录审计报告](reports/provider-free-model-audit-2026-12-11.md)
+[查看稳定的完整免费模型清单](FREE_MODELS.md) · [查看本次目录审计报告](reports/provider-free-model-audit-2026-12-12.md)
 
 ### 今日变化
 
-与 2026-12-10 相比，成功比较的 11 个 Provider 模型清单没有变化。
+与 2026-12-11 相比，在成功比较的 11 个 Provider 中：**新增 0 个，移除 1 个**。
+
+<details>
+<summary>查看移除的 1 个模型</summary>
+
+- `opencode:opencode:seaglass-alpha-free`
+
+</details>
 
 ### 展开完整模型列表
 
@@ -186,7 +193,7 @@
 </details>
 
 <details>
-<summary><strong>OpenCode Zen · 13 个模型</strong></summary>
+<summary><strong>OpenCode Zen · 12 个模型</strong></summary>
 
 - `opencode:opencode:beam-contributor` — beam-contributor
 - `opencode:opencode:big-pickle` — big-pickle
@@ -199,7 +206,6 @@
 - `opencode:opencode:muse-ember-1.1-free` — muse-ember-1.1-free
 - `opencode:opencode:nemotron-3.5-lightning-free` — nemotron-3.5-lightning-free
 - `opencode:opencode:nemotron-3.5-super-vl-free` — nemotron-3.5-super-vl-free
-- `opencode:opencode:seaglass-alpha-free` — seaglass-alpha-free
 - `opencode:opencode:subq-savant-1.4-free` — subq-savant-1.4-free
 
 </details>
