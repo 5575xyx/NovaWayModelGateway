@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "date": "2026-12-17",
-  "generatedAt": "2026-12-17T02:30:50.407Z",
-  "reportPath": "reports/provider-free-model-audit-2026-12-17.md",
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T01:32:04.038Z",
+  "reportPath": "reports/provider-free-model-audit-2026-12-18.md",
   "totalModels": 75,
   "providers": [
     {
@@ -506,7 +506,7 @@
         {
           "id": "opencode:iceman-contributor-free",
           "displayName": "iceman-contributor-free",
-          "contextWindow": 262144
+          "contextWindow": 1048576
         },
         {
           "id": "opencode:iceman-free",
@@ -542,7 +542,7 @@
     }
   ],
   "changes": {
-    "comparedWith": "2026-12-16",
+    "comparedWith": "2026-12-17",
     "added": [],
     "removed": [],
     "comparedProviders": [
