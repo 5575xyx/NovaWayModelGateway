@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "date": "2026-12-24",
-  "generatedAt": "2026-12-24T02:43:27.276Z",
-  "reportPath": "reports/provider-free-model-audit-2026-12-24.md",
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T02:38:20.288Z",
+  "reportPath": "reports/provider-free-model-audit-2026-12-25.md",
   "totalModels": 75,
   "providers": [
     {
@@ -542,16 +542,9 @@
     }
   ],
   "changes": {
-    "comparedWith": "2026-12-23",
+    "comparedWith": "2026-12-24",
     "added": [],
-    "removed": [
-      {
-        "provider": "opencode",
-        "id": "opencode:subq-savant-1.4-free",
-        "displayName": "subq-savant-1.4-free",
-        "contextWindow": 4194304
-      }
-    ],
+    "removed": [],
     "comparedProviders": [
       "openrouter",
       "zhipu",
