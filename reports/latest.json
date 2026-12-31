@@ -1,9 +1,9 @@
 {
   "schemaVersion": 2,
-  "date": "2026-12-30",
-  "generatedAt": "2026-12-30T02:45:52.493Z",
-  "reportPath": "reports/provider-free-model-audit-2026-12-30.md",
-  "totalModels": 74,
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T02:49:38.518Z",
+  "reportPath": "reports/provider-free-model-audit-2026-12-31.md",
+  "totalModels": 75,
   "providers": [
     {
       "id": "openrouter",
@@ -377,17 +377,17 @@
         },
         {
           "id": "openrouter/auto",
-          "displayName": "OpenRouter Auto Router",
+          "displayName": "OpenRouter: Auto Router",
           "contextWindow": 2000000
         },
         {
           "id": "openrouter/free",
-          "displayName": "OpenRouter Free Models Router",
+          "displayName": "OpenRouter: Free Models Router",
           "contextWindow": 200000
         },
         {
           "id": "openrouter/pareto-code",
-          "displayName": "OpenRouter Pareto Code Router",
+          "displayName": "OpenRouter: Pareto Code Router",
           "contextWindow": 2000000
         }
       ]
@@ -473,7 +473,7 @@
       "id": "opencode",
       "display": "OpenCode Zen",
       "status": "ok",
-      "count": 11,
+      "count": 12,
       "freeType": "实时零价模型（匿名通道）",
       "freeBasis": "实时抓取 https://opencode.ai/zen（Zen / Zen Go 双 tier）目录，并以 models.dev 定价 cost=0 判定免费；未配置密钥时回退匿名通道（Bearer public）",
       "risk": "匿名通道与免费层有速率和并发限制；部分免费模型只在 Go tier 提供；上游目录与定价可能随时变化",
@@ -487,6 +487,11 @@
           "id": "opencode:big-pickle",
           "displayName": "big-pickle",
           "contextWindow": 200000
+        },
+        {
+          "id": "opencode:crux-alpha-free",
+          "displayName": "crux-alpha-free",
+          "contextWindow": 1048576
         },
         {
           "id": "opencode:deepseek-v4.1-flash-free",
@@ -537,8 +542,15 @@
     }
   ],
   "changes": {
-    "comparedWith": "2026-12-29",
-    "added": [],
+    "comparedWith": "2026-12-30",
+    "added": [
+      {
+        "provider": "opencode",
+        "id": "opencode:crux-alpha-free",
+        "displayName": "crux-alpha-free",
+        "contextWindow": 1048576
+      }
+    ],
     "removed": [],
     "comparedProviders": [
       "openrouter",
