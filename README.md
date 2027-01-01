@@ -33,16 +33,16 @@
 
 <!-- AUDIT-SUMMARY-START -->
 
-> **目录审计于 2026-12-31（Asia/Shanghai）更新：75 个免费模型入口，覆盖 11/15 个 Provider。** 这里统计的是通过免费规则过滤的 Provider 模型入口，同一模型出现在多个 Provider 时会分别计数；本次未发送真实推理请求。
+> **目录审计于 2027-01-01（Asia/Shanghai）更新：68 个免费模型入口，覆盖 10/15 个 Provider。** 这里统计的是通过免费规则过滤的 Provider 模型入口，同一模型出现在多个 Provider 时会分别计数；本次未发送真实推理请求。
 
-> 未配置密钥：Google Gemini、GitHub Models。 本次目录失败：Cohere、Hugging Face。
+> 未配置密钥：Google Gemini、GitHub Models。 本次目录失败：SiliconFlow、Cohere、Hugging Face。
 
 | Provider                 | 状态      | 免费模型数 | 免费类型                 |
 | ------------------------ | --------- | ---------: | ------------------------ |
 | OpenRouter               | 🟢 正常   |         15 | 零价格模型               |
 | Google Gemini            | ⚪ 未接入 |     未接入 | 账号 Free Tier           |
 | Zhipu AI                 | 🟢 正常   |          2 | 官方免费型号             |
-| SiliconFlow              | 🟢 正常   |          5 | 免费白名单               |
+| SiliconFlow              | 🔴 失败   |   暂不可用 | 免费白名单               |
 | ModelScope               | 🟢 正常   |         16 | 账号免费额度             |
 | NVIDIA NIM               | 🟢 正常   |          3 | 免费开发端点             |
 | GitHub Models            | ⚪ 未接入 |     未接入 | 原型开发额度             |
@@ -51,20 +51,21 @@
 | SenseNova                | 🟢 正常   |          3 | 实时零价模型             |
 | Baidu Qianfan            | 🟢 正常   |          0 | 官方免费白名单交集       |
 | Kilo Code                | 🟢 正常   |          8 | 聚合免费模型             |
-| Agnes AI (China)         | 🟢 正常   |          5 | 官方免费模型             |
-| Agnes AI (International) | 🟢 正常   |          6 | 官方免费模型             |
+| Agnes AI (China)         | 🟢 正常   |          4 | 官方免费模型             |
+| Agnes AI (International) | 🟢 正常   |          5 | 官方免费模型             |
 | OpenCode Zen             | 🟢 正常   |         12 | 实时零价模型（匿名通道） |
 
-[查看稳定的完整免费模型清单](FREE_MODELS.md) · [查看本次目录审计报告](reports/provider-free-model-audit-2026-12-31.md)
+[查看稳定的完整免费模型清单](FREE_MODELS.md) · [查看本次目录审计报告](reports/provider-free-model-audit-2027-01-01.md)
 
 ### 今日变化
 
-与 2026-12-30 相比，在成功比较的 11 个 Provider 中：**新增 1 个，移除 0 个**。
+与 2026-12-31 相比，在成功比较的 10 个 Provider 中：**新增 0 个，移除 2 个**。
 
 <details>
-<summary>查看新增的 1 个模型</summary>
+<summary>查看移除的 2 个模型</summary>
 
-- `opencode:opencode:crux-alpha-free`
+- `agnes:agnes-2.5-flash`
+- `agnes-intl:agnes-2.5-flash`
 
 </details>
 
@@ -96,17 +97,6 @@
 
 - `zhipu:glm-4-flash` — GLM-4-Flash
 - `zhipu:glm-4.7-flash` — GLM-4.7-Flash
-
-</details>
-
-<details>
-<summary><strong>SiliconFlow · 5 个模型</strong></summary>
-
-- `siliconflow:Qwen/Qwen2.5-7B-Instruct`
-- `siliconflow:Qwen/Qwen3-8B`
-- `siliconflow:tencent/Hunyuan-MT-7B`
-- `siliconflow:THUDM/GLM-4-9B-0414`
-- `siliconflow:THUDM/GLM-Z1-9B-0414`
 
 </details>
 
@@ -172,9 +162,8 @@
 </details>
 
 <details>
-<summary><strong>Agnes AI (China) · 5 个模型</strong></summary>
+<summary><strong>Agnes AI (China) · 4 个模型</strong></summary>
 
-- `agnes:agnes-2.5-flash`
 - `agnes:agnes-3.0-flash`
 - `agnes:agnes-image-2.1-flash`
 - `agnes:agnes-image-2.5-flash`
@@ -183,9 +172,8 @@
 </details>
 
 <details>
-<summary><strong>Agnes AI (International) · 6 个模型</strong></summary>
+<summary><strong>Agnes AI (International) · 5 个模型</strong></summary>
 
-- `agnes-intl:agnes-2.5-flash`
 - `agnes-intl:agnes-3.0-flash`
 - `agnes-intl:agnes-image-2.0-flash`
 - `agnes-intl:agnes-image-2.1-flash`
