@@ -33,7 +33,7 @@
 
 <!-- AUDIT-SUMMARY-START -->
 
-> **目录审计于 2027-01-01（Asia/Shanghai）更新：68 个免费模型入口，覆盖 10/15 个 Provider。** 这里统计的是通过免费规则过滤的 Provider 模型入口，同一模型出现在多个 Provider 时会分别计数；本次未发送真实推理请求。
+> **目录审计于 2027-01-02（Asia/Shanghai）更新：69 个免费模型入口，覆盖 10/15 个 Provider。** 这里统计的是通过免费规则过滤的 Provider 模型入口，同一模型出现在多个 Provider 时会分别计数；本次未发送真实推理请求。
 
 > 未配置密钥：Google Gemini、GitHub Models。 本次目录失败：SiliconFlow、Cohere、Hugging Face。
 
@@ -50,22 +50,21 @@
 | Hugging Face             | 🔴 失败   |   暂不可用 | 实时零价端点             |
 | SenseNova                | 🟢 正常   |          3 | 实时零价模型             |
 | Baidu Qianfan            | 🟢 正常   |          0 | 官方免费白名单交集       |
-| Kilo Code                | 🟢 正常   |          8 | 聚合免费模型             |
+| Kilo Code                | 🟢 正常   |          9 | 聚合免费模型             |
 | Agnes AI (China)         | 🟢 正常   |          4 | 官方免费模型             |
 | Agnes AI (International) | 🟢 正常   |          5 | 官方免费模型             |
 | OpenCode Zen             | 🟢 正常   |         12 | 实时零价模型（匿名通道） |
 
-[查看稳定的完整免费模型清单](FREE_MODELS.md) · [查看本次目录审计报告](reports/provider-free-model-audit-2027-01-01.md)
+[查看稳定的完整免费模型清单](FREE_MODELS.md) · [查看本次目录审计报告](reports/provider-free-model-audit-2027-01-02.md)
 
 ### 今日变化
 
-与 2026-12-31 相比，在成功比较的 10 个 Provider 中：**新增 0 个，移除 2 个**。
+与 2027-01-01 相比，在成功比较的 10 个 Provider 中：**新增 1 个，移除 0 个**。
 
 <details>
-<summary>查看移除的 2 个模型</summary>
+<summary>查看新增的 1 个模型</summary>
 
-- `agnes:agnes-2.5-flash`
-- `agnes-intl:agnes-2.5-flash`
+- `kilo:nvidia/nemotron-3-ultra-550b-a55b:free`
 
 </details>
 
@@ -148,12 +147,13 @@
 </details>
 
 <details>
-<summary><strong>Kilo Code · 8 个模型</strong></summary>
+<summary><strong>Kilo Code · 9 个模型</strong></summary>
 
 - `kilo:google/lyria-3-clip-preview` — Google: Lyria 3 Clip Preview
 - `kilo:google/lyria-3-pro-preview` — Google: Lyria 3 Pro Preview
 - `kilo:kilo-auto/free` — Auto Free
 - `kilo:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` — NVIDIA: Nemotron 3 Nano Omni (free)
+- `kilo:nvidia/nemotron-3-ultra-550b-a55b:free` — NVIDIA: Nemotron 3 Ultra (free)
 - `kilo:nvidia/nemotron-3.5-lightning:free` — NVIDIA: Nemotron 3.5 Lightning (free)
 - `kilo:openrouter/auto` — OpenRouter: Auto Router
 - `kilo:openrouter/free` — OpenRouter: Free Models Router
